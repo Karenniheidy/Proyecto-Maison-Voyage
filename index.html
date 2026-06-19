@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Voyage | Agence de Voyage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dist/css/output.css">
+</head>
+<body class="bg-mv-bg text-mv-dark font-sans antialiased">
+
+  <header class="border-b border-mv-champagne/40 sticky top-0 bg-white/80 backdrop-blur-md z-40">
+    <div class="max-w-7xl mx-auto px-8 h-24 flex items-center justify-between">
+      <a href="#" class="font-logo text-xl uppercase tracking-[0.35em] text-mv-dark hover:opacity-80 transition-opacity">
+        MAISON<span class="font-bold text-mv-gold">VOYAGE</span>
+      </a>
+
+      <nav class="hidden md:flex space-x-14 text-sm tracking-widest uppercase font-medium">
+        <a href="#destinos" class="hover:text-mv-gold transition-colors">Colecciones</a>
+        <a href="#nosotros" class="hover:text-mv-gold transition-colors">Nuestra Historia</a>
+        <a href="#buscador-itinerario" class="hover:text-mv-gold transition-colors">Planificar</a>
+      </nav>
+
+      <div class="flex items-center space-x-6">
+        <button id="btn-login-modal" class="text-sm font-semibold tracking-widest uppercase text-mv-dark/70 hover:text-mv-dark py-2 cursor-pointer transition-colors">
+          Acceder
+        </button>
+        <button id="btn-mis-reservas" class="bg-mv-dark text-white text-xs tracking-widest uppercase px-6 py-3.5 rounded-full hover:bg-mv-gold transition-all flex items-center gap-3 cursor-pointer shadow-md">
+          <span>Mis Viajes</span>
+          <span id="badge-reservas" class="w-6 h-6 bg-white text-mv-dark rounded-full text-xs flex items-center justify-center font-bold">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-8 py-16">
+    
+    <!-- ================= SECCIÓN DESTINOS ================= -->
+    <section id="destinos" class="mb-32">
+      <div class="text-center mb-20">
+        <h2 class="text-3xl font-light tracking-widest uppercase text-mv-dark">Destinos</h2>
+        <div class="w-12 h-[1px] bg-mv-gold mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+        <!-- Tarjeta 1: Amalfi -->
+        <article class="bg-white rounded-2xl overflow-hidden group shadow-xs hover:shadow-xl transition-all duration-500 flex flex-col justify-between border border-mv-champagne/30">
+          <div class="relative h-80 overflow-hidden">
+            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80')"></div>
+          </div>
+          <div class="p-8 space-y-6 flex-grow flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex justify-between items-baseline">
+                <h3 class="text-xl font-medium tracking-wide">Costa Amalfitana</h3>
+                <p class="text-base font-bold text-mv-dark">$2,450 <span class="text-xs font-light text-mv-dark/50">USD</span></p>
+              </div>
+              <p class="text-sm text-mv-dark/60 leading-relaxed">Villas privadas suspendidas sobre el acantilado y navegación exclusiva por la costa de Italia.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <button onclick="verDetalleLugar('amalfi')" class="text-center text-xs font-bold tracking-widest uppercase border border-mv-dark/20 py-3.5 rounded-xl hover:bg-mv-champagne/20 transition-colors cursor-pointer">Detalles</button>
+              <button onclick="reservarDestinoDirecto('Costa Amalfitana, Italia')" class="text-center text-xs font-bold tracking-widest uppercase bg-mv-dark text-white py-3.5 rounded-xl hover:bg-mv-gold transition-all cursor-pointer">Reservar Ya</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2: Kioto -->
+        <article class="bg-white rounded-2xl overflow-hidden group shadow-xs hover:shadow-xl transition-all duration-500 flex flex-col justify-between border border-mv-champagne/30">
+          <div class="relative h-80 overflow-hidden">
+            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80')"></div>
+          </div>
+          <div class="p-8 space-y-6 flex-grow flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex justify-between items-baseline">
+                <h3 class="text-xl font-medium tracking-wide">Kioto Sagrado</h3>
+                <p class="text-base font-bold text-mv-dark">$3,100 <span class="text-xs font-light text-mv-dark/50">USD</span></p>
+              </div>
+              <p class="text-sm text-mv-dark/60 leading-relaxed">Estadías en entornos históricos con accesos privados y exclusivos a santuarios antiguos.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <button onclick="verDetalleLugar('kioto')" class="text-center text-xs font-bold tracking-widest uppercase border border-mv-dark/20 py-3.5 rounded-xl hover:bg-mv-champagne/20 transition-colors cursor-pointer">Detalles</button>
+              <button onclick="reservarDestinoDirecto('Kioto, Japón')" class="text-center text-xs font-bold tracking-widest uppercase bg-mv-dark text-white py-3.5 rounded-xl hover:bg-mv-gold transition-all cursor-pointer">Reservar Ya</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3: Santorini -->
+        <article class="bg-white rounded-2xl overflow-hidden group shadow-xs hover:shadow-xl transition-all duration-500 flex flex-col justify-between border border-mv-champagne/30">
+          <div class="relative h-80 overflow-hidden">
+            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-700" style="background-image: url('https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=800&q=80')"></div>
+          </div>
+          <div class="p-8 space-y-6 flex-grow flex flex-col justify-between">
+            <div class="space-y-3">
+              <div class="flex justify-between items-baseline">
+                <h3 class="text-xl font-medium tracking-wide">Santorini Oia</h3>
+                <p class="text-base font-bold text-mv-dark">$1,980 <span class="text-xs font-light text-mv-dark/50">USD</span></p>
+              </div>
+              <p class="text-sm text-mv-dark/60 leading-relaxed">Suites minimalistas frente al mar con piscinas de borde infinito integradas hacia el horizonte.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 pt-2">
+              <button onclick="verDetalleLugar('santorini')" class="text-center text-xs font-bold tracking-widest uppercase border border-mv-dark/20 py-3.5 rounded-xl hover:bg-mv-champagne/20 transition-colors cursor-pointer">Detalles</button>
+              <button onclick="reservarDestinoDirecto('Santorini, Grecia')" class="text-center text-xs font-bold tracking-widest uppercase bg-mv-dark text-white py-3.5 rounded-xl hover:bg-mv-gold transition-all cursor-pointer">Reservar Ya</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SECCIÓN NUESTRA HISTORIA ================= -->
+    <section id="nosotros" class="mb-32 bg-white rounded-3xl p-12 md:p-20 border border-mv-champagne/40 shadow-xs">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8 order-2 lg:order-1">
+          <h2 class="text-3xl font-light tracking-wide uppercase text-mv-dark">Nuestra Historia</h2>
+          <p class="text-base text-mv-dark/70 leading-relaxed font-light">
+            Maison Voyage nació en los salones de una discreta galería de arte holandesa, bajo la premisa de que viajar no es trasladarse de un punto geográfico a otro, sino la búsqueda de una emoción inmutable y suspendida en el tiempo.
+          </p>
+          <p class="text-base text-mv-dark/70 leading-relaxed font-light">
+            Inspirados por la maestría del claroscuro y los misterios atemporales del arte clásico, diseñamos itinerarios como si fuesen lienzos únicos. Cada experiencia que curamos rinde homenaje al detalle absoluto, transformando los horizontes del mundo en colecciones privadas para mentes sensibles.
+          </p>
+        </div>
+
+        <div class="flex justify-center order-1 lg:order-2">
+          <div class="relative p-3 bg-white border border-mv-champagne/60 rounded-xl shadow-lg max-w-sm">
+            <img src="https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?auto=format&fit=crop&w=800&q=80" 
+                 alt="La joven de la perla" 
+                 class="rounded-lg grayscale-[20%] hover:grayscale-0 transition-all duration-500 max-h-[440px] w-full object-cover">
+            <div class="absolute inset-0 border border-mv-gold/20 m-6 pointer-events-none"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BUSCADOR ITINERARIO ================= -->
+    <section id="buscador-itinerario" class="mb-24 scroll-mt-28">
+      <div class="bg-gradient-premium p-10 md:p-14 rounded-3xl border border-mv-champagne/60 shadow-xl relative">
+        <h2 class="text-2xl font-light tracking-widest mb-12 text-center uppercase text-mv-dark">Planificar Itinerario</h2>
+        
+        <form id="form-reserva" class="space-y-8">
+          <div class="flex space-x-8 border-b border-mv-dark/10 pb-4">
+            <button type="button" id="tab-idavuelta" class="text-xs font-bold tracking-widest uppercase pb-2 border-b-2 border-mv-dark cursor-pointer transition-all">Ida y Vuelta</button>
+            <button type="button" id="tab-soloida" class="text-xs font-bold tracking-widest uppercase pb-2 border-b-2 border-transparent text-mv-dark/40 hover:text-mv-dark cursor-pointer transition-all">Solo Ida</button>
+          </div>
+
+          <div id="contenedor-inputs-grid" class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-6 grid-transition">
+            <div class="flex flex-col space-y-2">
+              <label for="origen" class="text-xs font-bold tracking-wider uppercase text-mv-dark/60">Origen</label>
+              <input type="text" id="origen" list="ciudades-origen" required placeholder="Ciudad de origen" 
+                class="w-full bg-white rounded-xl px-4 py-4 text-sm border border-mv-champagne/80 focus:outline-hidden focus:ring-1 focus:ring-mv-gold transition-all">
+              <datalist id="ciudades-origen">
+                <option value="Bogotá, Colombia (BOG)"></option>
+                <option value="Madrid, España (MAD)"></option>
+                <option value="Miami, EE.UU. (MIA)"></option>
+              </datalist>
+            </div>
+
+            <div class="flex flex-col space-y-2">
+              <label for="destino" class="text-xs font-bold tracking-wider uppercase text-mv-dark/60">Destino</label>
+              <input type="text" id="destino" list="ciudades-destino" required placeholder="Ciudad destino" 
+                class="w-full bg-white rounded-xl px-4 py-4 text-sm border border-mv-champagne/80 focus:outline-hidden focus:ring-1 focus:ring-mv-gold transition-all">
+              <datalist id="ciudades-destino">
+                <option value="Costa Amalfitana, Italia"></option>
+                <option value="Kioto, Japón"></option>
+                <option value="Santorini, Grecia"></option>
+              </datalist>
+            </div>
+
+            <div class="flex flex-col space-y-2">
+              <label for="fecha-ida" class="text-xs font-bold tracking-wider uppercase text-mv-dark/60">Fecha de Ida</label>
+              <input type="date" id="fecha-ida" required class="w-full bg-white rounded-xl px-4 py-4 text-sm border border-mv-champagne/80 focus:outline-hidden focus:ring-1 focus:ring-mv-gold transition-all">
+            </div>
+
+            <div id="wrapper-vuelta" class="flex flex-col space-y-2 grid-transition">
+              <label for="fecha-vuelta" class="text-xs font-bold tracking-wider uppercase text-mv-dark/60">Fecha de Vuelta</label>
+              <input type="date" id="fecha-vuelta" required class="w-full bg-white rounded-xl px-4 py-4 text-sm border border-mv-champagne/80 focus:outline-hidden focus:ring-1 focus:ring-mv-gold transition-all">
+            </div>
+
+            <div id="wrapper-viajeros" class="flex flex-col space-y-2 grid-transition">
+              <label for="viajeros" class="text-xs font-bold tracking-wider uppercase text-mv-dark/60">Viajeros</label>
+              <select id="viajeros" class="w-full bg-white rounded-xl px-4 py-4 text-sm border border-mv-champagne/80 focus:outline-hidden focus:ring-1 focus:ring-mv-gold transition-all h-[54px]">
+                <option value="1 Pasajero">1 Pasajero</option>
+                <option value="2 Pasajeros">2 Pasajeros</option>
+                <option value="Grupo Familiar">Grupo Familiar</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex justify-end pt-2">
+            <button type="submit" class="bg-mv-dark text-white text-xs font-bold tracking-widest uppercase px-12 py-5 rounded-xl hover:bg-mv-gold transition-all duration-300 cursor-pointer shadow-md">
+              Confirmar Reserva
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= MODALES ================= -->
+  <div id="modal-auth" class="fixed inset-0 bg-mv-dark/50 backdrop-blur-md hidden justify-center items-center z-50 p-4 transition-all duration-300">
+    <div class="bg-white border border-mv-champagne/50 rounded-3xl max-w-md w-full p-10 shadow-2xl relative">
+      <button id="btn-cerrar-auth" class="absolute top-6 right-6 text-2xl font-light cursor-pointer text-mv-dark/40 hover:text-mv-dark transition-colors">&times;</button>
+      
+      <div class="text-center mb-8">
+        <h4 class="font-logo text-lg uppercase tracking-[0.3em] mb-2">MAISON<span class="font-bold text-mv-gold">VOYAGE</span></h4>
+        <p class="text-xs text-mv-dark/50 font-light">Ingrese a su portafolio privado de colecciones</p>
+      </div>
+
+      <form id="form-login-manual" class="space-y-5">
+        <div class="flex flex-col space-y-1.5">
+          <label for="auth-email" class="text-[11px] font-bold uppercase tracking-wider text-mv-dark/60">Correo Electrónico</label>
+          <input type="email" id="auth-email" required placeholder="nombre@ejemplo.com" 
+            class="w-full bg-mv-bg/50 border border-mv-champagne rounded-xl px-4 py-3.5 text-sm focus:outline-hidden focus:border-mv-gold transition-colors">
+        </div>
+        <div class="flex flex-col space-y-1.5">
+          <label for="auth-password" class="text-[11px] font-bold uppercase tracking-wider text-mv-dark/60">Contraseña</label>
+          <input type="password" id="auth-password" required placeholder="••••••••" 
+            class="w-full bg-mv-bg/50 border border-mv-champagne rounded-xl px-4 py-3.5 text-sm focus:outline-hidden focus:border-mv-gold transition-colors">
+        </div>
+        <button type="submit" class="w-full bg-mv-dark text-white text-xs font-bold tracking-widest uppercase py-4 rounded-xl hover:bg-mv-gold transition-colors shadow-xs cursor-pointer mt-2">
+          Iniciar Sesión
+        </button>
+      </form>
+
+      <div class="relative flex py-6 items-center">
+        <div class="flex-grow border-t border-mv-champagne/40"></div>
+        <span class="flex-shrink mx-4 text-[10px] font-bold text-mv-dark/30 uppercase tracking-widest">O</span>
+        <div class="flex-grow border-t border-mv-champagne/40"></div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <button onclick="loginSocial('Google')" class="border border-mv-champagne hover:bg-mv-bg px-4 py-3 rounded-xl text-xs font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer">
+          <span class="font-bold text-red-500">G</span> <span class="text-mv-dark/70">Google</span>
+        </button>
+        <button onclick="loginSocial('Facebook')" class="border border-mv-champagne hover:bg-mv-bg px-4 py-3 rounded-xl text-xs font-medium flex items-center justify-center gap-2 transition-colors cursor-pointer">
+          <span class="font-bold text-blue-600">F</span> <span class="text-mv-dark/70">Facebook</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-reservas" class="fixed inset-0 bg-mv-dark/60 backdrop-blur-md hidden justify-center items-center z-50 p-4">
+    <div class="bg-white border border-mv-champagne rounded-3xl max-w-xl w-full p-8 shadow-2xl relative">
+      <div class="flex justify-between items-center border-b border-mv-champagne pb-5 mb-6">
+        <h4 class="text-sm font-bold tracking-widest uppercase text-mv-dark">Itinerarios y Pases de Abordaje</h4>
+        <button id="btn-cerrar-reservas" class="text-2xl font-light cursor-pointer text-mv-dark/50 hover:text-mv-dark">&times;</button>
+      </div>
+      <div id="lista-reservas-render" class="space-y-6 max-h-[400px] overflow-y-auto pr-2"></div>
+    </div>
+  </div>
+
+  <div id="modal-detalle" class="fixed inset-0 bg-mv-dark/40 backdrop-blur-md hidden justify-center items-center z-50 p-4">
+    <div class="bg-white border border-mv-champagne rounded-2xl max-w-lg w-full p-8 shadow-2xl">
+      <div class="flex justify-between items-center border-b border-mv-champagne pb-4 mb-4">
+        <h4 id="modal-titulo" class="text-lg font-medium text-mv-dark">Ficha de Curaduría</h4>
+        <button onclick="cerrarModalDetalle()" class="text-2xl font-light cursor-pointer">&times;</button>
+      </div>
+      <p id="modal-descripcion" class="text-sm leading-relaxed mb-6 text-mv-dark/70"></p>
+      <div class="bg-mv-champagne/30 p-4 rounded-xl flex justify-between items-center">
+        <span class="text-xs uppercase tracking-wider font-semibold">Inversión Estimada:</span>
+        <span id="modal-precio" class="text-sm font-bold text-mv-dark"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="./src/js/main.js"></script>
+</body>
+</html>

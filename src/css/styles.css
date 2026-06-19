@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mv-bg: #FAFAF9;
+  --color-mv-champagne: #F5E6E0;
+  --color-mv-riviera: #E3F2FD;
+  --color-mv-gold: #C5A059;
+  --color-mv-dark: #111111;
+  --color-mv-card: #FFFFFF;
+
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-mv-bg);
+  color: var(--color-mv-dark);
+  font-family: var(--font-sans);
+  font-size: 16px; 
+  overflow-x: hidden;
+}
+
+.font-logo {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0.4em;
+  font-weight: 300;
+}
+
+.bg-gradient-premium {
+  background: linear-gradient(135deg, #FDF8F5 0%, #F0F7FC 100%);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.grid-transition {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
